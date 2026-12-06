@@ -1,3 +1,10 @@
+> [!NOTE]
+> **Discontinued concept (2026).** This was an early idea that is no longer being developed. It stays here, read-only, as part of my learning path. Today I build for real businesses with **[Vectyo](https://vectyo-landing-page.vercel.app)**.
+>
+> *Concepto discontinuado (2026): fue una idea que hoy ya no se va a llevar a cabo. Queda acá, en solo lectura, como parte de mi recorrido.*
+
+---
+
 # GEMS Gestión
 
 Sistema de gestión para centros de estética: clientes, ficha de salud versionada, registro de sesiones, totales por tratamiento y caja. Next.js 16 + Supabase.
